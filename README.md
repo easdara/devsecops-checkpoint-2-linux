@@ -80,6 +80,10 @@ git init
 git add .
 git commit -m "feat: java app with GitHub Actions CI and jar artifact"
 git branch -M main
-git remote add origin https://github.com/<ваш-логин>/devsecops-checkpoint-2-linux.git
+git remote add origin https://github.com/easdara/devsecops-checkpoint-2-linux.git
 git push -u origin main
 ```
+
+## Репозиторий
+
+<https://github.com/easdara/devsecops-checkpoint-2-linux>
